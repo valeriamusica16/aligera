@@ -1,0 +1,279 @@
+.aligera-app {
+	max-width: 1080px;
+	color: #241c15;
+}
+
+.aligera-app h1,
+.aligera-app h2 {
+	color: #241c15;
+	font-weight: 560;
+}
+
+.aligera-head {
+	margin: 12px 0 20px;
+}
+
+.aligera-kicker {
+	margin: 0 0 4px;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	font-size: 11px;
+	color: #8f3d24;
+}
+
+.aligera-head h1 {
+	margin: 0;
+	font-family: Palatino, "Iowan Old Style", Georgia, serif;
+	font-size: 40px;
+	line-height: 1.1;
+	font-weight: 500;
+}
+
+.aligera-head p:last-child {
+	max-width: 62ch;
+	color: #5e564e;
+	font-size: 15px;
+}
+
+.aligera-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 18px;
+	padding: 0;
+	list-style: none;
+}
+
+.aligera-pills li {
+	margin: 0;
+	padding: 6px 10px;
+	border: 1px solid #e4dcd0;
+	border-radius: 999px;
+	background: #fffdf8;
+	color: #4d453d;
+	font-size: 12px;
+}
+
+.aligera-stats {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.aligera-stats article,
+.aligera-panel {
+	background: #fffdf8;
+	border: 1px solid #e4dcd0;
+	border-radius: 16px;
+	padding: 18px;
+}
+
+.aligera-stats p,
+.aligera-stats span {
+	margin: 0;
+	color: #6f645b;
+}
+
+.aligera-stats strong {
+	display: block;
+	margin: 6px 0;
+	font-family: Palatino, "Iowan Old Style", Georgia, serif;
+	font-size: 34px;
+	font-weight: 500;
+	line-height: 1;
+	color: #241c15;
+}
+
+.aligera-panel {
+	margin: 0 0 16px;
+}
+
+.aligera-panel h2 {
+	margin-top: 0;
+}
+
+.aligera-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.aligera-app .button-primary {
+	background: #8f3d24;
+	border-color: #7a331e;
+}
+
+.aligera-app .button-primary:hover,
+.aligera-app .button-primary:focus {
+	background: #732f1b;
+	border-color: #732f1b;
+}
+
+.aligera-progress {
+	margin-top: 16px;
+}
+
+.aligera-bar {
+	height: 8px;
+	border-radius: 999px;
+	background: #efe8df;
+	overflow: hidden;
+}
+
+.aligera-bar span {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: #8f3d24;
+}
+
+.aligera-log {
+	margin: 12px 0 0;
+	padding: 0;
+	list-style: none;
+	max-height: 220px;
+	overflow: auto;
+}
+
+.aligera-log li {
+	margin: 0;
+	padding: 6px 0;
+	border-top: 1px solid #efe8df;
+	color: #4d453d;
+}
+
+.aligera-warn {
+	color: #8f3d24;
+}
+
+.aligera-choice,
+.aligera-check,
+.aligera-field {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+	margin: 0 0 10px;
+}
+
+.aligera-choice span,
+.aligera-field span {
+	display: block;
+}
+
+.aligera-choice small,
+.aligera-field small,
+.aligera-note {
+	display: block;
+	color: #6f645b;
+}
+
+.aligera-field input[type="number"] {
+	width: 120px;
+}
+
+.aligera-app fieldset {
+	border: 0;
+	margin: 0 0 16px;
+	padding: 0;
+}
+
+.aligera-app legend {
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.aligera-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 12px;
+}
+
+.aligera-card,
+.aligera-group {
+	border: 1px solid #e4dcd0;
+	border-radius: 14px;
+	background: #fff;
+	padding: 10px;
+}
+
+.aligera-card img,
+.aligera-group img {
+	display: block;
+	width: 100%;
+	height: 140px;
+	object-fit: cover;
+	border-radius: 10px;
+	background: #efe8df;
+}
+
+.aligera-card strong,
+.aligera-group strong {
+	display: block;
+	margin-top: 8px;
+}
+
+.aligera-card span,
+.aligera-group span,
+.aligera-empty {
+	color: #6f645b;
+}
+
+.aligera-badge {
+	display: inline-block;
+	margin-top: 6px;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #efe8df;
+	font-size: 12px;
+}
+
+.aligera-badge.is-used {
+	background: #e5f2ea;
+	color: #1f6b45;
+}
+
+.aligera-group {
+	margin-bottom: 12px;
+}
+
+.aligera-group .aligera-grid {
+	margin-top: 10px;
+}
+
+.aligera-quarantine {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.aligera-quarantine li {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	align-items: center;
+	margin: 0;
+	padding: 10px 0;
+	border-top: 1px solid #efe8df;
+}
+
+.aligera-actions {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.aligera-cell {
+	min-width: 140px;
+}
+
+.aligera-cell .aligera-actions {
+	margin-top: 6px;
+}
+
+@media (max-width: 782px) {
+	.aligera-stats {
+		grid-template-columns: 1fr;
+	}
+}
